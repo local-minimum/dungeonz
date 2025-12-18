@@ -245,7 +245,7 @@ MonoBehaviour:
     maxBaseShape: {x: 5, y: 5}
     closestDoorProximity: 2
   hallGenerator:
-    blockShape: {x: 9, y: 9}
+    blockShape: {x: 13, y: 13}
     exitOptions: 010000000200000002000000030000000300000003000000030000000300000004000000
     exitRings: 2
     closestExitProximity: 7

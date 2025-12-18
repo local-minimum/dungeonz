@@ -1,0 +1,43 @@
+Fight
+- Enemy list
+  - Abilities
+  - Health
+1. => accumulate into a difficulty skill check
+   => give rebate based on character skill in same categories and inventory
+   => roll for outcome
+   => update character state based on outcome
+   => update the "fight"
+
+Many times fights have player and enemy phases and it's a matter of attack defence pairings
+
+---
+
+2. => Reduce a fight down to a single skill-check. There's just one enemy, it has a particular skill check category
+   => Match against player skill and inventory
+   => Get the outcome
+
+Maybe you can invest luck before or after? To tilt chance of success?
+But luck is a slow resource.
+
+I think only before is more interesting...
+
+Lets say there are dice, and each side of a skill check gets 2 D6 each. 
+Buth then the difficulty vs character skill may add one or more dice to either side.
+Spending luck gives player an extra dice. This has to be decided in advance.
+
+Or even lets say each side rolls their first dice, you may still spend luck to get extra dice, but now they cost 2 luck per dice
+
+This might be even more interesting if you have partial information about the different outcomes of the encounter...
+
+>  +10pt Get <RARE LOOT> and <AMOUNT> xp
+>= 0pt <AMOUNT> xp
+<  0pt Loose <AMOUNT> health
+<  -10pt Get <AFFLICTION> and loose <AMOUNT> health
+
+But how do you keep them varied except for the thresholds without creating too complex game?
+
+---
+
+Fight puzzles
+
+Connect nodes of enemy and character actions to invoke battle sequence?
